@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.env
+.venv/
+instance/
+*.sqlite3
+auravault.db
+/static/uploads/
+.DS_Store
+
+# VS Code
+.vscode/

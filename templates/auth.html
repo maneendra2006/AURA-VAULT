@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Aura Vault — Sign in</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="manifest" href="/static/manifest.json">
+</head>
+<body>
+  <div id="auth-page" class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-icon">A</div>
+        <div>
+          <h1>Aura Vault</h1>
+          <p>Sign in or create an account to access your AI chat.</p>
+        </div>
+      </div>
+
+      <div class="auth-tabs">
+        <button id="tab-login" class="auth-tab active" onclick="switchAuthTab('login')">Login</button>
+        <button id="tab-register" class="auth-tab" onclick="switchAuthTab('register')">Register</button>
+      </div>
+
+      <div id="login-panel" class="auth-panel">
+        <label>Email</label>
+        <input id="login-email" type="email" placeholder="you@example.com" autocomplete="email">
+        <label>Password</label>
+        <input id="login-password" type="password" placeholder="Password" autocomplete="current-password">
+        <button class="auth-submit" onclick="submitLogin()">Sign in</button>
+      </div>
+
+      <div id="register-panel" class="auth-panel hidden">
+        <label>Name</label>
+        <input id="register-name" type="text" placeholder="Your name" autocomplete="name">
+        <label>Email</label>
+        <input id="register-email" type="email" placeholder="you@example.com" autocomplete="email">
+        <label>Password</label>
+        <input id="register-password" type="password" placeholder="Create password" autocomplete="new-password">
+        <button class="auth-submit" onclick="submitRegister()">Create account</button>
+      </div>
+
+      <div id="auth-error" class="auth-error hidden"></div>
+    </div>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
